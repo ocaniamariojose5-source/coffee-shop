@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+body {
+   background-image: url(logo.jpg);
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+   background-size: cover;
+   background-position: center center
+}
+</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CAFFEINE EXPRESSO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="startScreen">
+    <button onclick="showSection('aboutBtn')">Click Here to Start</button>
+  </div>
+
+  <div id="aboutBtn" style="display:none;">
+    <button onclick="showSection('about')">About Our Coffee Shop</button>
+  </div>
+
+  <div id="about" class="section">
+    <center>
+    <h2>About Our Coffee Shop</h2>
+    <p> Our Coffee Shop have the best serve coffee, bread and pastry in Z,C where every sips feels like a warm hug and every bite feels like heaven, Near Baliwasan Avocado Drive Near ZPPSU	</p>
+    <center><img src="bread.jpg"></center>
+    <button onclick="showSection('familyBtn')">THE FOUNDER OF CAFFEINE EXPRESSO</button>
+    </center>
+  </div>
+
+  <div id="familyBtn" style="display:none;">
+    <button onclick="showSection('family')">THE OWNER</button>
+  </div>
+
+  <div id="family" class="section">
+    <center>
+    <h1>OCANIA, MARIO JOSE A.</h1>
+    <h1> NATIVIDAD, JUNNEL E.</h1>
+    <center><img src="loko.jpg" alt="Family Photo"></center>
+    <button onclick="showSection('specialBtn')">Next: Special</button>
+    </center>
+  </div>
+
+  <div id="specialBtn" style="display:none;">
+    <button onclick="showSection('special')">Special</button>
+  </div>
+
+  <div id="special" class="section">
+    <h2>MENU</h2>
+    <center><img src="new.jpeg"></center>
+  </div>
+  <script>
+    function showSection(id) {
+      const el = document.getElementById(id);
+      el.style.display = 'block';
+      if (el.classList.contains('section')) {
+        el.style.animation = 'fadeIn 0.5s forwards';
+      }
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+
+</body>
+</html>
